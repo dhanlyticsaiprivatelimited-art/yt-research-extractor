@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible problem with extraction or exports.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve yt-research-extractor.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Which version, branch, or commit are you using?
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or API request
+      description: Paste the command or request body you used. Remove private data.
+      render: shell
+  - type: textarea
+    id: report
+    attributes:
+      label: scrape_report.json
+      description: Paste the report when possible. It is the fastest way to debug.
+      render: json
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and anything unusual about your network setup.

@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a new extractor, export, or workflow.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: What research or creator workflow would this unlock?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: What should the CLI, API, or output files do?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - CLI
+        - API
+        - Metadata
+        - Transcript
+        - Comments
+        - Thumbnails
+        - Batch extraction
+        - Exports
+        - Documentation
+    validations:
+      required: true

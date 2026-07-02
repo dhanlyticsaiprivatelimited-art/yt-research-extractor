@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yt-dlp
+youtube-transcript-api
+youtube-comment-downloader
+pydantic
+typer
+requests
+python-dotenv
+pytest
+ruff
